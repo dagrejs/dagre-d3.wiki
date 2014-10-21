@@ -20,7 +20,6 @@ Or some of our other examples:
 
 * [Sentence Tokenization](http://cpettitt.github.com/project/dagre-d3/latest/demo/sentence-tokenization.html)
 * [TCP State Diagram](http://cpettitt.github.com/project/dagre-d3/latest/demo/tcp-state-diagram.html)
-    * [TCP State Diagram](http://cpettitt.github.com/project/dagre-d3/latest/demo/tcp-state-diagram-json.html) using JSON as input.
 * [ETL Visualization](http://cpettitt.github.io/project/dagre-d3/latest/demo/etl-status.html)
 * [Style Attributes](http://cpettitt.github.io/project/dagre-d3/latest/demo/style-attrs.html)
 * [User-defined Node Shapes](http://cpettitt.github.io/project/dagre-d3/latest/demo/user-defined-nodes.html)

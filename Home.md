@@ -22,6 +22,8 @@ Or some of our other examples:
 * [TCP State Diagram](http://cpettitt.github.com/project/dagre-d3/latest/demo/tcp-state-diagram.html)
 * [ETL Visualization](http://cpettitt.github.io/project/dagre-d3/latest/demo/etl-status.html)
 * [Style Attributes](http://cpettitt.github.io/project/dagre-d3/latest/demo/style-attrs.html)
+* [Built-in Shapes](http://cpettitt.github.io/project/dagre-d3/latest/demo/shapes)
+* [Built-in Arrows](http://cpettitt.github.io/project/dagre-d3/latest/demo/arrows.html)
 * [User-defined Shapes and Arrows](http://cpettitt.github.io/project/dagre-d3/latest/demo/user-defined.html)
 * [Tooltip on Hover](http://cpettitt.github.io/project/dagre-d3/latest/demo/hover.html)
 

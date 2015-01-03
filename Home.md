@@ -26,6 +26,7 @@ Or some of our other examples:
 * [Built-in Arrows](http://cpettitt.github.io/project/dagre-d3/latest/demo/arrows.html)
 * [User-defined Shapes and Arrows](http://cpettitt.github.io/project/dagre-d3/latest/demo/user-defined.html)
 * [Tooltip on Hover](http://cpettitt.github.io/project/dagre-d3/latest/demo/hover.html)
+* [Graph Story Board](http://cpettitt.github.io/project/dagre-d3/latest/demo/graph-story-board.html)
 
 These demos and more can be found in the `demo` folder of the project. Simply
 open them in your browser - there is no need to start a web server.

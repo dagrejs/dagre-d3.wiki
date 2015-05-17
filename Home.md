@@ -76,7 +76,7 @@ Before building this library you need to install the [npm package manager](http:
 
 Check out this project and run this command from the root of the project:
 
-    $ make dist
+    $ gulp dist
 
 This will generate `dagre-d3.js` and `dagre-d3.min.js` in the `dist` directory
 of the project.

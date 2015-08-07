@@ -50,7 +50,7 @@ You can install dagre-d3 with bower using the following command:
 
 then, include the dependencies in the correct order in your HTML file: 
 
-    <script src="bower_components/lodash/dist/lodash.js"></script>
+    <script src="bower_components/lodash/lodash.js"></script>
     <script src="bower_components/graphlib/dist/graphlib.core.js"></script>
     <script src="bower_components/dagre/dist/dagre.core.js"></script>
     <script src="bower_components/dagre-d3/dist/dagre-d3.core.js"></script>

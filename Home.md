@@ -14,23 +14,20 @@ Dagre-d3 is a [D3](http://d3js.org)-based renderer for [dagre](https://github.co
 
 ## Demos
 
-Try our [interactive demo](http://cpettitt.github.com/project/dagre-d3/latest/demo/interactive-demo.html)!
+Try our [interactive demo](https://dagrejs.github.io/project/dagre-d3/latest/demo/interactive-demo.html)!
 
 Or some of our other examples:
 
-* [Sentence Tokenization](http://cpettitt.github.com/project/dagre-d3/latest/demo/sentence-tokenization.html)
-* [TCP State Diagram](http://cpettitt.github.com/project/dagre-d3/latest/demo/tcp-state-diagram.html)
-* [ETL Visualization](http://cpettitt.github.io/project/dagre-d3/latest/demo/etl-status.html)
-* [Style Attributes](http://cpettitt.github.io/project/dagre-d3/latest/demo/style-attrs.html)
-* [Built-in Shapes](http://cpettitt.github.io/project/dagre-d3/latest/demo/shapes)
-* [Built-in Arrows](http://cpettitt.github.io/project/dagre-d3/latest/demo/arrows.html)
-* [User-defined Shapes and Arrows](http://cpettitt.github.io/project/dagre-d3/latest/demo/user-defined.html)
-* [Tooltip on Hover](http://cpettitt.github.io/project/dagre-d3/latest/demo/hover.html)
-* [Graph Story Board](http://cpettitt.github.io/project/dagre-d3/latest/demo/graph-story-board.html)
-* [Clusters](http://cpettitt.github.io/project/dagre-d3/latest/demo/clusters.html) _experimental_
-
-These demos and more can be found in the `demo` folder of the project. Simply
-open them in your browser - there is no need to start a web server.
+* [Sentence Tokenization](https://dagrejs.github.io/project/dagre-d3/latest/demo/sentence-tokenization.html)
+* [TCP State Diagram](https://dagrejs.github.io/project/dagre-d3/latest/demo/tcp-state-diagram.html)
+* [ETL Visualization](https://dagrejs.github.io/project/dagre-d3/latest/demo/etl-status.html)
+* [Style Attributes](https://dagrejs.github.io/project/dagre-d3/latest/demo/style-attrs.html)
+* [Built-in Shapes](https://dagrejs.github.io/project/dagre-d3/latest/demo/shapes)
+* [Built-in Arrows](https://dagrejs.github.io/project/dagre-d3/latest/demo/arrows.html)
+* [User-defined Shapes and Arrows](https://dagrejs.github.io/project/dagre-d3/latest/demo/user-defined.html)
+* [Tooltip on Hover](https://dagrejs.github.io/project/dagre-d3/latest/demo/hover.html)
+* [Graph Story Board](https://dagrejs.github.io/project/dagre-d3/latest/demo/graph-story-board.html)
+* [Clusters](https://dagrejs.github.io/project/dagre-d3/latest/demo/clusters.html) _experimental_
 
 ## Installing 
 
@@ -76,11 +73,11 @@ Before building this library you need to install the [npm package manager](http:
 
 Check out this project and run this command from the root of the project:
 
-    $ gulp dist
+    $ make dist
 
 This will generate `dagre-d3.js` and `dagre-d3.min.js` in the `dist` directory
 of the project.
 
 ## License
 
-Dagre is licensed under the terms of the MIT License. See [LICENSE](/cpettitt/dagre/blob/master/LICENSE) for details.
+Dagre-d3 is licensed under the terms of the MIT License. See [LICENSE](/dagrejs/dagre-d3/blob/master/LICENSE) for details.

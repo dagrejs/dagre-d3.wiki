@@ -56,8 +56,8 @@ then, include the dependencies in the correct order in your HTML file:
 
 You can get the latest browser-ready scripts:
 
-* [dagre-d3.js](http://cpettitt.github.io/project/dagre-d3/latest/dagre-d3.js)
-* [dagre-d3.min.js](http://cpettitt.github.io/project/dagre-d3/latest/dagre-d3.min.js)
+* [dagre-d3.js](https://dagrejs.github.io/project/dagre-d3/latest/dagre-d3.js)
+* [dagre-d3.min.js](https://dagrejs.github.io/project/dagre-d3/latest/dagre-d3.min.js)
 
 You can also get the scripts for a particular version. For example, to get v0.3.0:
 

@@ -1,4 +1,4 @@
-Dagre-d3 is a [D3](http://d3js.org)-based renderer for [dagre](https://github.com/cpettitt/dagre).
+Dagre-d3 is a [D3](http://d3js.org)-based renderer for [dagre](https://github.com/dagrejs/dagre).
 
 # Table of Contents
 
@@ -8,7 +8,7 @@ Dagre-d3 is a [D3](http://d3js.org)-based renderer for [dagre](https://github.co
     * [Bower Install](#bower-install)
     * [Browser Scripts](#browser-scripts)
     * [Source Build](#source-build)
-* [Bug Tracking](/cpettitt/dagre/issues)
+* [Bug Tracking](/dagrejs/dagre/issues)
 * [[Contributing]]
 * [License](#license)
 
@@ -61,11 +61,11 @@ You can get the latest browser-ready scripts:
 
 You can also get the scripts for a particular version. For example, to get v0.3.0:
 
-* [dagre-d3.js](http://cpettitt.github.io/project/dagre-d3/v0.3.0/dagre-d3.js)
-* [dagre-d3.min.js](http://cpettitt.github.io/project/dagre-d3/v0.3.0/dagre-d3.min.js)
+* [dagre-d3.js](http://dagrejs.github.io/project/dagre-d3/v0.3.0/dagre-d3.js)
+* [dagre-d3.min.js](http://dagrejs.github.io/project/dagre-d3/v0.3.0/dagre-d3.min.js)
 
 
-Look at the [releases page](https://github.com/cpettitt/dagre-d3/releases) to find a list of versions.
+Look at the [releases page](https://github.com/dagrejs/dagre-d3/releases) to find a list of versions.
 
 ### Source Build
 
